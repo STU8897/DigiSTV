@@ -34,10 +34,10 @@ Ukuran MCU (tombol 2): 16×16 (32 unit @ 32 B) atau 8×8 (128 unit @ 8 B).
 Perkiraan durasi kirim 8-16 detik, lihat [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 <p align="center">
-  <img src="docs/images/display_main.png" width="512" alt="TX_display">
+  <img src="docs/images/image.png" width="512" alt="gambar dari boot on logo">
 </p>
 <p align="center">
-  <img src="docs/images/display_main.png" width="512" alt="image.png">
+  <img src="docs/images/TX_display.png" width="512" alt="transmit">
 </p>
 
 ### Tombol
@@ -114,6 +114,11 @@ Proyek komunitas tidak resmi, tidak berafiliasi dengan F4HWN maupun Quansheng.
 
 ## English
 
+<p align="center">
+  <img src="docs/images/display_main.png" width="512" alt="main display">
+</p>
+
+
 DigiSTV sends and receives a **128×64, 1-bit picture** (the radio's LCD resolution) over **AFSK 1200 baud**
 (Bell 202, as APRS). The picture is the boot logo. It is split into units and **every unit is one HDLC frame**
 with its own index and CRC-16, so the receiver counts how many units are **ok** and how many are **bad**.
@@ -121,6 +126,13 @@ with its own index and CRC-16, so the receiver counts how many units are **ok** 
 **Modes:** `SEQ` (units in order), `RND` (scattered order), `LINE` (one strip per frame, 4 or 8 frames),
 `FULL` (whole screen in one frame: one bit error loses the picture). MCU size: 16×16 (32 units) or 8×8 (128 units).
 Airtime is roughly 8-16 s. Frame format: [docs/PROTOCOL.md](docs/PROTOCOL.md).
+
+<p align="center">
+  <img src="docs/images/image.png" width="512" alt="image source from boot on logo">
+</p>
+<p align="center">
+  <img src="docs/images/TX_display.png" width="512" alt="transmit">
+</p>
 
 **Keys:** `1` mode · `2` MCU size · `3` speaker · `4` picture/info · `5` reset RX · `UP`/`DOWN` tune RX ·
 `MENU`(OK) or held `PTT` = transmit · `EXIT` back/quit/abort.
