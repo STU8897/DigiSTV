@@ -12,7 +12,9 @@
 
 ## Bahasa Indonesia
 
-![Hasil RX 32 ok 0 bad](docs/images/docs/images/display_main.png)
+<p align="center">
+  <img src="docs/images/display_main.png" width="256" alt="main display">
+</p>
 
 DigiSTV mengirim dan menerima gambar **128×64 piksel (1 bit)**, yaitu resolusi layar HT, lewat
 **AFSK 1200 baud** (Bell 202, seperti APRS). Gambar yang dikirim adalah logo boot radio.
