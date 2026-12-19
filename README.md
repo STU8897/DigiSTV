@@ -13,7 +13,7 @@
 ## Bahasa Indonesia
 
 <p align="center">
-  <img src="docs/images/display_main.png" width="256" alt="main display">
+  <img src="docs/images/display_main.png" width="512" alt="main display">
 </p>
 
 DigiSTV mengirim dan menerima gambar **128×64 piksel (1 bit)**, yaitu resolusi layar HT, lewat
@@ -32,6 +32,13 @@ sehingga penerima bisa menghitung berapa unit yang **ok** dan berapa yang **bad*
 
 Ukuran MCU (tombol 2): 16×16 (32 unit @ 32 B) atau 8×8 (128 unit @ 8 B).
 Perkiraan durasi kirim 8-16 detik, lihat [docs/PROTOCOL.md](docs/PROTOCOL.md).
+
+<p align="center">
+  <img src="docs/images/display_main.png" width="512" alt="TX_display">
+</p>
+<p align="center">
+  <img src="docs/images/display_main.png" width="512" alt="image.png">
+</p>
 
 ### Tombol
 
