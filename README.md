@@ -36,6 +36,9 @@ Perkiraan durasi kirim 8-16 detik, lihat [docs/PROTOCOL.md](docs/PROTOCOL.md).
 <p align="center">
   <img src="docs/images/image.png" width="512" alt="gambar dari boot on logo">
 </p>
+
+<video src="https://github.com/user-attachments/assets/6694ea4a-2dc0-428d-b25f-b1ebda007612" controls width="100%"></video>
+
 <p align="center">
   <img src="docs/images/TX_display.png" width="512" alt="transmit">
 </p>
@@ -133,6 +136,9 @@ Airtime is roughly 8-16 s. Frame format: [docs/PROTOCOL.md](docs/PROTOCOL.md).
 <p align="center">
   <img src="docs/images/image.png" width="512" alt="image source from boot on logo">
 </p>
+
+<video src="https://github.com/user-attachments/assets/6694ea4a-2dc0-428d-b25f-b1ebda007612" controls width="100%"></video>
+
 <p align="center">
   <img src="docs/images/TX_display.png" width="512" alt="transmit">
 </p>
