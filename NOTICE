@@ -1,0 +1,18 @@
+DigiSTV - digital SSTV overlay app for Quansheng UV-K5 V3 / UV-K1 (F4HWN firmware)
+Copyright 2026 [NAMA / CALLSIGN ANDA]
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This work builds on the F4HWN overlay-app framework and on sstv_app.c:
+  Copyright 2026 Armel F4HWN, Apache License 2.0
+  https://github.com/armel/uv-k1-k5v3-firmware-custom
+The structure, the app API usage and the RX band-pass of digistv_app.c are taken
+from sstv_app.c. build.sh, app.ld and gen_assets.py follow the conventions of the
+overlay apps in that repository (App/apps/*), and need its app_api.h,
+app_overlay.h, app_assets.py and pack_app.py to build.
+
+The firmware itself descends from the UV-K5 open-source work of DualTachyon and
+the Egzumer / F4HWN custom firmwares (Apache 2.0).
+
+This is an unofficial community project, not affiliated with or endorsed by
+F4HWN or Quansheng.
