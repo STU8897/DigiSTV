@@ -37,7 +37,13 @@ Perkiraan durasi kirim 8-16 detik, lihat [docs/PROTOCOL.md](docs/PROTOCOL.md).
   <img src="docs/images/image.png" width="512" alt="gambar dari boot on logo">
 </p>
 
-<video src="https://github.com/user-attachments/assets/6694ea4a-2dc0-428d-b25f-b1ebda007612" controls width="100%"></video>
+
+
+
+https://github.com/user-attachments/assets/2fed117c-a330-4601-a770-ae68bbd54949
+
+
+demonstrasi rx dari software pribadi
 
 <p align="center">
   <img src="docs/images/TX_display.png" width="512" alt="transmit">
@@ -137,7 +143,12 @@ Airtime is roughly 8-16 s. Frame format: [docs/PROTOCOL.md](docs/PROTOCOL.md).
   <img src="docs/images/image.png" width="512" alt="image source from boot on logo">
 </p>
 
-<video src="https://github.com/user-attachments/assets/6694ea4a-2dc0-428d-b25f-b1ebda007612" controls width="100%"></video>
+
+
+https://github.com/user-attachments/assets/a7242584-c6e8-4f6e-b4b3-f43281adb1aa
+
+
+demonstration RX from my sdr software
 
 <p align="center">
   <img src="docs/images/TX_display.png" width="512" alt="transmit">
