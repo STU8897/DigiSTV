@@ -12,6 +12,8 @@
 
 ## Bahasa Indonesia
 
+![Hasil RX 32 ok 0 bad](docs/images/)
+
 DigiSTV mengirim dan menerima gambar **128×64 piksel (1 bit)**, yaitu resolusi layar HT, lewat
 **AFSK 1200 baud** (Bell 202, seperti APRS). Gambar yang dikirim adalah logo boot radio.
 Gambar dipecah menjadi unit, dan **setiap unit adalah satu frame HDLC** dengan indeks dan CRC-16 sendiri,
