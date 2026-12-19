@@ -65,12 +65,15 @@ digistv/
   gen_assets.py   membuat digistv_assets.h + digistv_assets.bin (teks, tabel sinus, ikon)
   app.ld          linker script (overlay 4 KiB di RAM)
   build.sh        build + pack menjadi DigiSTV.app
+  DigiSTV.app     application
 docs/PROTOCOL.md  format frame di udara, tabel unit, durasi
 ```
 
 `digistv_assets.h` **tidak** disimpan di repo: dibuat otomatis oleh `gen_assets.py` setiap kali build.
 
 ### Build
+
+cukup mudah, seharusnya bisa instal manual melalui website uvstudio f4hwn karena itu satu satunya cara praktis untuk melakukan instalassi aplikasinya
 
 DigiSTV memakai kerangka overlay dari repo firmware
 [armel/uv-k1-k5v3-firmware-custom](https://github.com/armel/uv-k1-k5v3-firmware-custom)
@@ -137,7 +140,11 @@ Airtime is roughly 8-16 s. Frame format: [docs/PROTOCOL.md](docs/PROTOCOL.md).
 **Keys:** `1` mode · `2` MCU size · `3` speaker · `4` picture/info · `5` reset RX · `UP`/`DOWN` tune RX ·
 `MENU`(OK) or held `PTT` = transmit · `EXIT` back/quit/abort.
 
-**Build:** DigiSTV is an overlay app of the
+**Build:** 
+
+It’s quite straightforward; you should be able to install it manually via the UVStudio F4HWN website, as that is the only practical way to install the application.
+
+DigiSTV is an overlay app of the
 [F4HWN firmware](https://github.com/armel/uv-k1-k5v3-firmware-custom). Copy `digistv/` to
 `App/apps/digistv/` in a clone of that repo and run `./compile-app.sh digistv`, or `./build.sh` inside the folder
 with `arm-none-eabi-gcc` in `PATH`. Output: `DigiSTV.app` (4048 of 4096 B with GCC 13.2.1 `-Os`, API level 3 required),
