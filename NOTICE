@@ -14,5 +14,5 @@ app_overlay.h, app_assets.py and pack_app.py to build.
 The firmware itself descends from the UV-K5 open-source work of DualTachyon and
 the Egzumer / F4HWN custom firmwares (Apache 2.0).
 
-This is an unofficial community project, not affiliated with or endorsed by
+This is an official community project, not affiliated with or endorsed by
 F4HWN or Quansheng.
